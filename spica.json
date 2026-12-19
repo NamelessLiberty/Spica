@@ -1,0 +1,21 @@
+{
+  "name": "Spica",
+  "version": "0.1.0",
+  "description": "Self hosted messaging client built on top of [matrix]",
+  "infisical": {
+    "env": "dev",
+    "path": "/spica",
+    "projectId": "386edf84-b9b2-4ca4-adfb-41dc7d8ad039"
+  },
+  "next": {
+    "enabled": true,
+    "port": 10011
+  },
+  "elysia": {
+    "enabled": true,
+    "port": 11011
+  },
+  "lib": {
+    "publish": false
+  }
+}

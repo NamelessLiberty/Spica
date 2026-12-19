@@ -1,0 +1,12 @@
+services:
+  spica:
+    container_name: spica
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file:
+      - .env.spica
+    ports:
+      - "10011:10011"
+      - "11011:11011"
+    restart: unless-stopped
