@@ -1,1 +1,1 @@
-export type { App as SpicaApp } from "../../Elysia/src/app";
+export type { App as SpicaApp } from "../../Elysia/src/app"

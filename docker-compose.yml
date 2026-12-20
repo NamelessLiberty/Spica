@@ -6,6 +6,8 @@ services:
       dockerfile: Dockerfile
     env_file:
       - .env.spica
+    volumes:
+      - ./spica.json:/app/spica.json
     ports:
       - "10011:10011"
       - "11011:11011"
