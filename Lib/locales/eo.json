@@ -1,0 +1,9 @@
+{
+  "spica": {
+    "settings": {
+      "title": "Agordoj de Spica",
+      "description": "Agordu preferojn por Spica.",
+      "empty": "Neniuj specifaj agordoj por Spica ankoraŭ estas agorditaj."
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "spica": {
+    "settings": {
+      "title": "Setelan Spica",
+      "description": "Atur preferensi kanggo Spica.",
+      "empty": "Durung ana setelan khusus Spica sing diatur."
+    }
+  }
+}

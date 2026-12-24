@@ -1,0 +1,9 @@
+{
+  "spica": {
+    "settings": {
+      "title": "Spica 设置",
+      "description": "配置 Spica 的偏好设置。",
+      "empty": "尚未配置 Spica 的专属设置。"
+    }
+  }
+}

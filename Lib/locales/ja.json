@@ -1,0 +1,9 @@
+{
+  "spica": {
+    "settings": {
+      "title": "Spica の設定",
+      "description": "Spica の環境設定を構成します。",
+      "empty": "Spica 固有の設定はまだ構成されていません。"
+    }
+  }
+}

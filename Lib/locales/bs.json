@@ -1,0 +1,9 @@
+{
+  "spica": {
+    "settings": {
+      "title": "Postavke za Spica",
+      "description": "Konfigurišite postavke za Spica.",
+      "empty": "Još nisu konfigurisane specifične postavke za Spica."
+    }
+  }
+}

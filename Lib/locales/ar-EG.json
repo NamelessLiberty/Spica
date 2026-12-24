@@ -1,0 +1,9 @@
+{
+  "spica": {
+    "settings": {
+      "title": "إعدادات Spica",
+      "description": "اضبط تفضيلات Spica.",
+      "empty": "مفيش إعدادات خاصة بـ Spica مضبوطة لحد دلوقتي."
+    }
+  }
+}

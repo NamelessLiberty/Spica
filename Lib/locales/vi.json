@@ -1,0 +1,9 @@
+{
+  "spica": {
+    "settings": {
+      "title": "Cài đặt Spica",
+      "description": "Cấu hình tùy chọn cho Spica.",
+      "empty": "Chưa cấu hình cài đặt riêng cho Spica."
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "spica": {
+    "settings": {
+      "title": "Spica Ayarları",
+      "description": "Spica için tercihleri yapılandırın.",
+      "empty": "Henüz Spica uygulamasına özgü ayar yapılandırılmadı."
+    }
+  }
+}

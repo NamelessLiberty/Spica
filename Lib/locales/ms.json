@@ -1,0 +1,9 @@
+{
+  "spica": {
+    "settings": {
+      "title": "Tetapan Spica",
+      "description": "Konfigurasikan keutamaan untuk Spica.",
+      "empty": "Tiada tetapan khusus Spica dikonfigurasikan lagi."
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "spica": {
+    "settings": {
+      "title": "Spica-instellingen",
+      "description": "Configureer voorkeuren voor Spica.",
+      "empty": "Nog geen Spica-specifieke instellingen geconfigureerd."
+    }
+  }
+}

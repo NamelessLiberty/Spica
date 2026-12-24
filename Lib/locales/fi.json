@@ -1,0 +1,9 @@
+{
+  "spica": {
+    "settings": {
+      "title": "Sovelluksen Spica asetukset",
+      "description": "Määritä sovelluksen Spica asetukset.",
+      "empty": "Sovellukselle Spica ei ole vielä määritetty omia asetuksia."
+    }
+  }
+}
