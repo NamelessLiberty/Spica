@@ -7,8 +7,9 @@ services:
     env_file:
       - .env.spica
     volumes:
-      - ./spica.json:/app/spica.json
+      - ./spica.json:/app/spica.json:ro
     ports:
-      - "10011:10011"
-      - "11011:11011"
+      # Bound to loopback; use a reverse proxy on the host or shared network for external access.
+      - "127.0.0.1:10011:10011"
+      - "127.0.0.1:11011:11011"
     restart: unless-stopped
