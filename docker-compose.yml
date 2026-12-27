@@ -5,7 +5,7 @@ services:
       context: .
       dockerfile: Dockerfile
     env_file:
-      - .env.spica
+      - Elysia/.env
     volumes:
       - ./spica.json:/app/spica.json:ro
     ports:

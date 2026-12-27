@@ -1,7 +1,10 @@
 {
+  "id": "spica",
   "name": "Spica",
+  "shortName": "Spc",
   "version": "0.1.0",
   "description": "Self hosted messaging client built on top of [matrix]",
+  "gradient": "linear-gradient(135deg, #DFF3FF 0%, #7FD0FF 20%, #3A8DFF 45%, #2457C4 75%, #0F2A66 100%)",
   "infisical": {
     "env": "dev",
     "path": "/spica",
@@ -21,5 +24,22 @@
   "database": {
     "enabled": true
   },
-  "gradient": "linear-gradient(135deg, #DFF3FF 0%, #7FD0FF 20%, #3A8DFF 45%, #2457C4 75%, #0F2A66 100%)"
+  "rateLimit": {
+    "window": "1m",
+    "limit": 100
+  },
+  "ui": {
+    "defaultTheme": "amoled",
+    "defaultLocale": "en",
+    "hiddenSidebarRoutes": [
+      "/login",
+      "/register",
+      "/oauth"
+    ],
+    "manifest": {
+      "display": "standalone",
+      "themeColor": "#000000",
+      "backgroundColor": "#000000"
+    }
+  }
 }
