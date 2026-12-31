@@ -1,6 +1,6 @@
 services:
   spica:
-    container_name: spica
+    container_name: ${COMPOSE_CONTAINER_PREFIX:-}spica
     build:
       context: .
       dockerfile: Dockerfile
